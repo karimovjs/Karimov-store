@@ -1,6 +1,7 @@
-let dasdurchi = {
-    ism: 'Shanur',
-    yoshi: 16 ,
-}
+let ism = 'Shanur';
+let familiya = 'Karimov';
+let age = 16;
+let ish = 'Fullstack dasdurchiman'
 
-console.log(dasdurchi)
+let result = `Salom mening ismim ${ism} familiyam ${familiya} men ${ish} yoshim ${age} da`;
+console.log(result)
